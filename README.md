@@ -32,3 +32,6 @@ I write about engineering leadership, system design and AI in [engineering-notes
 #### Currently learning
 
 Building with Claude (API, Claude Code and MCP) on the way to the Claude Certified Architect certification.
+#### Connect
+
+[LinkedIn](https://www.linkedin.com/in/nagabhushan-hiremath/)
